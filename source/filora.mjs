@@ -5,10 +5,14 @@ export const filoraApp = {
   "platformKey": "android",
   "status": "preparing",
   "statusLabel": {
-    "fr": "En préparation",
-    "en": "Coming soon"
+    "fr": "En cours d’examen sur Google Play",
+    "en": "Under review on Google Play"
   },
   "storeUrl": "",
+  "trailerUrl": {
+    "fr": "https://www.youtube.com/shorts/5G80wXbqn-k",
+    "en": "https://www.youtube.com/shorts/J2f7B_mlkfY"
+  },
   "storeLabel": {
     "fr": "Google Play",
     "en": "Google Play"
@@ -53,13 +57,13 @@ export const filoraApp = {
   },
   "features": {
     "fr": [
-      "Prix prévu en France de 1,00 € en achat unique",
+      "1,00 € en achat unique en France à la sortie",
       "Sans publicité ni achat intégré",
       "Export PNG et vidéo accélérée sur appareil compatible",
       "Android 10 ou ultérieur. WebView 105 requis pour le jeu complet."
     ],
     "en": [
-      "Planned price in France of €1.00 for a single purchase",
+      "Single purchase at launch: €1.00 in France",
       "No ads or in-app purchases",
       "PNG and time-lapse export on compatible devices",
       "Android 10 or later. Full game requires WebView 105."
