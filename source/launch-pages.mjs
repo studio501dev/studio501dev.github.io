@@ -1,3 +1,4 @@
+import { filoraSupport } from "./filora.mjs";
 import { aquarevaneSupport } from "./aquarevane.mjs";
 import { nocturneSupport } from "./nocturne-accordo.mjs";
 import { aureliaSupport } from "./aurelia.mjs";
@@ -320,6 +321,7 @@ export const launchPolicies = {
 
 export const appSupport = {
   aurelia: aureliaSupport,
+  filora: filoraSupport,
   aquarevane: aquarevaneSupport,
   ...nocturneSupport,
   memoa: {

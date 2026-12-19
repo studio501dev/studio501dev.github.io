@@ -1,3 +1,4 @@
+import { filoraPolicy } from "./filora.mjs";
 import { aquarevanePolicy } from "./aquarevane.mjs";
 import { launchPolicies } from "./launch-pages.mjs";
 import { ciselPairlinePolicies } from "./cisel-pairline.mjs";
@@ -13,6 +14,7 @@ export const policies = {
   ...budgetPilotPolicies,
   ...escalePolicies,
   ...launchPolicies,
+  filora: filoraPolicy,
   aquarevane: aquarevanePolicy,
   "decision-tree-studio": {
     lastUpdated: { fr: "26 juillet 2026", en: "July 26, 2026" },

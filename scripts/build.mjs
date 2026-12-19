@@ -149,8 +149,8 @@ function homePage(lang) {
       </div>
       <div class="hero-system" aria-label="${fr ? "Applications Studio501 pour Windows et Android" : "Studio501 applications for Windows and Android"}" data-reveal>
         <div class="system-glow"></div><div class="system-path"></div>
-        <div class="floating-app floating-app--one">${iconMarkup(apps[0], "floating-icon")}<span>Decision Tree<br>Studio</span></div>
-        <div class="floating-app floating-app--two">${iconMarkup(apps[2], "floating-icon")}<span>Ma Liste de<br>Courses</span></div>
+        <div class="floating-app floating-app--one">${iconMarkup(apps.find(app => app.slug === "decision-tree-studio"), "floating-icon")}<span>Decision Tree<br>Studio</span></div>
+        <div class="floating-app floating-app--two">${iconMarkup(apps.find(app => app.slug === "ma-liste-de-courses"), "floating-icon")}<span>Ma Liste de<br>Courses</span></div>
         <div class="floating-app floating-app--three">${iconMarkup(appBySlug("myhomeassistant"), "floating-icon")}<span>MyHomeAssistant</span></div>
         <div class="platform-chip platform-chip--windows">Windows</div><div class="platform-chip platform-chip--android">Android</div>
       </div>

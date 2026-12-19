@@ -1,3 +1,4 @@
+import { filoraApp } from "./filora.mjs";
 import { nualumiApp } from "./nualumi.mjs";
 import { aquarevaneApp } from "./aquarevane.mjs";
 import { ciselPairlineApps } from "./cisel-pairline.mjs";
@@ -448,6 +449,7 @@ export const apps = [
       en: "Subscriptions, amounts and documents stay on the device unless you choose to export or share them. Google Play separately processes technical update information.",
     },
   },
+  filoraApp,
   aquarevaneApp,
 ];
 

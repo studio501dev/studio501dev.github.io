@@ -1,9 +1,41 @@
 [
   {
+    "slug": "nualumi",
+    "name": "Nualumi — coloriage zen",
+    "platform": "Android",
+    "status": "published",
+    "icon": "/assets/nualumi.webp",
+    "summary": {
+      "fr": "96 dessins à colorier par numéros ou librement, sans publicité et hors connexion.",
+      "en": "96 drawings to colour by numbers or freely, with no ads and offline."
+    },
+    "features": {
+      "fr": [
+        "Illustrations à colorier à votre rythme",
+        "Progression et préférences enregistrées localement",
+        "Fonctionnement hors connexion",
+        "Aucun compte et aucune publicité",
+        "Achat unique, sans abonnement ni achat intégré",
+        "Français, anglais, allemand, espagnol, italien et portugais du Brésil"
+      ],
+      "en": [
+        "Illustrations to colour at your own pace",
+        "Progress and preferences saved locally",
+        "Offline operation",
+        "No account and no advertising",
+        "One-time purchase, without subscriptions or in-app purchases",
+        "French, English, German, Spanish, Italian and Brazilian Portuguese"
+      ]
+    },
+    "screenshots": [],
+    "storeUrl": "https://play.google.com/store/apps/details?id=app.studio501.nualumi",
+    "privacyUrl": "https://studio501.fr/privacy/nualumi/"
+  },
+  {
     "slug": "aurelia",
     "name": "Aurélia — Les Jardins oubliés",
     "platform": "Android",
-    "status": "preparing",
+    "status": "published",
     "icon": "/assets/apps/aurelia/icon.png",
     "summary": {
       "fr": "Fusionnez des objets enchantés et redonnez vie à des jardins oubliés. Sans pub, sans énergie, hors ligne.",
@@ -37,6 +69,7 @@
       "/assets/apps/aurelia/03-jardin.png",
       "/assets/apps/aurelia/04-recettes.png"
     ],
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.studio501.aurelia",
     "privacyUrl": "https://studio501.fr/privacy/aurelia/"
   },
   {
@@ -215,7 +248,7 @@
     "slug": "sudoku-nocturne",
     "name": "Sudoku Nocturne",
     "platform": "Android",
-    "status": "preparing",
+    "status": "published",
     "icon": "/assets/apps/sudoku-nocturne/icon.png",
     "summary": {
       "fr": "Le Sudoku élégant qui vous explique ses indices. Sans pub, sans compte, hors ligne.",
@@ -248,13 +281,14 @@
       ]
     },
     "screenshots": [],
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.nocturne.sudoku",
     "privacyUrl": "https://studio501.fr/privacy/sudoku-nocturne/"
   },
   {
     "slug": "solitaire-nocturne",
     "name": "Solitaire Nocturne",
     "platform": "Android",
-    "status": "preparing",
+    "status": "published",
     "icon": "/assets/apps/solitaire-nocturne/icon.png",
     "summary": {
       "fr": "Le Klondike classique, avec option donnes gagnables. Sans pub, sans compte, hors ligne.",
@@ -285,13 +319,14 @@
       ]
     },
     "screenshots": [],
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.nocturne.solitaire",
     "privacyUrl": "https://studio501.fr/privacy/solitaire-nocturne/"
   },
   {
     "slug": "nocturne-bebe",
     "name": "Nocturne Bébé",
     "platform": "Android",
-    "status": "preparing",
+    "status": "published",
     "icon": "/assets/apps/nocturne-bebe/icon.png",
     "summary": {
       "fr": "Bruit blanc, cœur, pluie, berceuses : 12 sons pour apaiser bébé. Sans pub, hors ligne.",
@@ -322,13 +357,14 @@
       ]
     },
     "screenshots": [],
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.nocturne.baby",
     "privacyUrl": "https://studio501.fr/privacy/nocturne-bebe/"
   },
   {
     "slug": "accordo",
     "name": "Accordo",
     "platform": "Android",
-    "status": "preparing",
+    "status": "published",
     "icon": "/assets/apps/accordo/icon.png",
     "summary": {
       "fr": "Accordez-vous en un coup d’œil. Guitare, basse, ukulélé, violon. Sans pub, hors ligne.",
@@ -361,6 +397,7 @@
       ]
     },
     "screenshots": [],
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.accordo.tuner",
     "privacyUrl": "https://studio501.fr/privacy/accordo/"
   },
   {
@@ -885,6 +922,51 @@
     ],
     "storeUrl": "https://play.google.com/store/apps/details?id=com.studio501.mesabonnements",
     "privacyUrl": "https://studio501.fr/privacy/mes-abonnements/"
+  },
+  {
+    "slug": "filora",
+    "name": "Filora",
+    "platform": "Android",
+    "status": "preparing",
+    "icon": "/assets/apps/filora/icon.png",
+    "summary": {
+      "fr": "Choisissez un fil et brodez 75 motifs du bout du doigt, même hors connexion.",
+      "en": "Choose your yarn and stitch 75 designs with your fingertip, even offline."
+    },
+    "features": {
+      "fr": [
+        "Prix prévu en France de 1,00 € en achat unique",
+        "Sans publicité ni achat intégré",
+        "Export PNG et vidéo accélérée sur appareil compatible",
+        "Android 10 ou ultérieur. WebView 105 requis pour le jeu complet."
+      ],
+      "en": [
+        "Planned price in France of €1.00 for a single purchase",
+        "No ads or in-app purchases",
+        "PNG and time-lapse export on compatible devices",
+        "Android 10 or later. Full game requires WebView 105."
+      ]
+    },
+    "screenshots": {
+      "fr": [
+        "/assets/apps/filora/fr5.webp",
+        "/assets/apps/filora/fr1.webp",
+        "/assets/apps/filora/fr2.webp",
+        "/assets/apps/filora/fr3.webp",
+        "/assets/apps/filora/fr4.webp",
+        "/assets/apps/filora/fr6.webp"
+      ],
+      "en": [
+        "/assets/apps/filora/en5.webp",
+        "/assets/apps/filora/en1.webp",
+        "/assets/apps/filora/en2.webp",
+        "/assets/apps/filora/en3.webp",
+        "/assets/apps/filora/en4.webp",
+        "/assets/apps/filora/en6.webp"
+      ]
+    },
+    "storeUrl": "",
+    "privacyUrl": "https://studio501.fr/privacy/filora/"
   },
   {
     "slug": "aquarevane",
