@@ -1,3 +1,4 @@
+import { luxmetrePolicy } from "./luxmetre-pro.mjs";
 import { niveauPolicy } from "./niveau.mjs";
 import { filoraPolicy } from "./filora.mjs";
 import { aquarevanePolicy } from "./aquarevane.mjs";
@@ -9,6 +10,7 @@ import { escalePolicies } from "./escale.mjs";
 import { aureliaPolicy } from "./aurelia.mjs";
 
 export const policies = {
+  "luxmetre-pro": luxmetrePolicy,
   niveau: niveauPolicy,
   aurelia: aureliaPolicy,
   ...ciselPairlinePolicies,
@@ -320,4 +322,5 @@ export const policies = {
     },
   },
 };
+
 

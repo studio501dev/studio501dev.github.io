@@ -1,3 +1,4 @@
+import { luxmetreApp } from "./luxmetre-pro.mjs";
 import { niveauApp } from "./niveau.mjs";
 import { filoraApp } from "./filora.mjs";
 import { nualumiApp } from "./nualumi.mjs";
@@ -40,6 +41,7 @@ export const site = {
 };
 
 export const apps = [
+  luxmetreApp,
   niveauApp,
   nualumiApp,
   aureliaApp,
@@ -456,3 +458,4 @@ export const apps = [
 ];
 
 export const findApp = (slug) => apps.find((app) => app.slug === slug || app.privacySlug === slug);
+

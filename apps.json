@@ -1,5 +1,38 @@
 [
   {
+    "slug": "luxmetre-pro",
+    "name": "Luxmètre Pro",
+    "platform": "Android",
+    "status": "preparing",
+    "icon": "/assets/apps/luxmetre-pro/icon.png",
+    "summary": {
+      "fr": "Mesurez l’éclairage ambiant en lux avec le capteur de votre téléphone Android.",
+      "en": "Measure ambient light in lux using your Android phone’s light sensor."
+    },
+    "features": {
+      "fr": [
+        "Affichage en lux",
+        "Courbe et statistiques",
+        "Historique local et étalonnage"
+      ],
+      "en": [
+        "Lux readings",
+        "Live chart and statistics",
+        "Local history and calibration"
+      ]
+    },
+    "screenshots": {
+      "fr": [
+        "/assets/apps/luxmetre-pro/fr.png"
+      ],
+      "en": [
+        "/assets/apps/luxmetre-pro/en.png"
+      ]
+    },
+    "storeUrl": "",
+    "privacyUrl": "https://studio501.fr/privacy/luxmetre-pro/"
+  },
+  {
     "slug": "niveau",
     "name": "Niveau à bulle",
     "platform": "Android",
