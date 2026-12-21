@@ -4,7 +4,7 @@ export const niveauApp = {
   platform: "Android",
   platformKey: "android",
   status: "preparing",
-  statusLabel: { fr: "Publication en préparation", en: "Preparing for release" },
+  statusLabel: { fr: "En cours d’examen sur Google Play", en: "Under review on Google Play" },
   storeUrl: "",
   storeLabel: { fr: "Google Play", en: "Google Play" },
   trailerUrl: {
@@ -52,3 +52,4 @@ export const niveauPolicy = {
     ],
   },
 };
+
