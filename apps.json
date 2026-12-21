@@ -1,5 +1,38 @@
 [
   {
+    "slug": "niveau",
+    "name": "Niveau à bulle",
+    "platform": "Android",
+    "status": "preparing",
+    "icon": "/assets/apps/niveau/icon.png",
+    "summary": {
+      "fr": "Vérifiez une surface avec un niveau à bulle et une lecture numérique hors ligne.",
+      "en": "Check a surface with an offline bubble level and digital reading."
+    },
+    "features": {
+      "fr": [
+        "Mesure à plat ou sur la tranche",
+        "Degrés et pourcentage",
+        "Mesure figée et zéro relatif"
+      ],
+      "en": [
+        "Flat and edge measurements",
+        "Degrees and percent",
+        "Reading hold and relative zero"
+      ]
+    },
+    "screenshots": {
+      "fr": [
+        "/assets/apps/niveau/fr.png"
+      ],
+      "en": [
+        "/assets/apps/niveau/en.png"
+      ]
+    },
+    "storeUrl": "",
+    "privacyUrl": "https://studio501.fr/privacy/niveau/"
+  },
+  {
     "slug": "nualumi",
     "name": "Nualumi — coloriage zen",
     "platform": "Android",

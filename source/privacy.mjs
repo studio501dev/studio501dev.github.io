@@ -1,3 +1,4 @@
+import { niveauPolicy } from "./niveau.mjs";
 import { filoraPolicy } from "./filora.mjs";
 import { aquarevanePolicy } from "./aquarevane.mjs";
 import { launchPolicies } from "./launch-pages.mjs";
@@ -8,6 +9,7 @@ import { escalePolicies } from "./escale.mjs";
 import { aureliaPolicy } from "./aurelia.mjs";
 
 export const policies = {
+  niveau: niveauPolicy,
   aurelia: aureliaPolicy,
   ...ciselPairlinePolicies,
   ...nocturnePolicies,
@@ -318,3 +320,4 @@ export const policies = {
     },
   },
 };
+

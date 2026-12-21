@@ -1,3 +1,4 @@
+import { niveauApp } from "./niveau.mjs";
 import { filoraApp } from "./filora.mjs";
 import { nualumiApp } from "./nualumi.mjs";
 import { aquarevaneApp } from "./aquarevane.mjs";
@@ -39,6 +40,7 @@ export const site = {
 };
 
 export const apps = [
+  niveauApp,
   nualumiApp,
   aureliaApp,
   ...ciselPairlineApps,
