@@ -3,7 +3,7 @@
     "slug": "boussole-pro",
     "name": "Boussole Pro",
     "platform": "Android",
-    "status": "preparing",
+    "status": "published",
     "icon": "/assets/apps/boussole-pro/icon.png",
     "summary": {
       "fr": "Lisez votre cap magnétique et fixez une direction à suivre sur Android.",
@@ -31,7 +31,7 @@
         "/assets/apps/boussole-pro/en-night.png"
       ]
     },
-    "storeUrl": "",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.studio501.boussolepro",
     "privacyUrl": "https://studio501.fr/privacy/boussole-pro/"
   },
   {
