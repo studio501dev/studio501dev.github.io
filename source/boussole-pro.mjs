@@ -4,7 +4,7 @@ export const boussoleApp = {
   platform: "Android",
   platformKey: "android",
   status: "preparing",
-  statusLabel: { fr: "Publication en préparation", en: "Preparing for release" },
+  statusLabel: { fr: "En cours d’examen sur Google Play", en: "Under review on Google Play" },
   storeUrl: "",
   storeLabel: { fr: "Google Play", en: "Google Play" },
   packageName: "com.studio501.boussolepro",
@@ -14,6 +14,8 @@ export const boussoleApp = {
     fr: ["/assets/apps/boussole-pro/fr-day.png", "/assets/apps/boussole-pro/fr-night.png"],
     en: ["/assets/apps/boussole-pro/en-day.png", "/assets/apps/boussole-pro/en-night.png"],
   },
+  trailerUrl: { fr: "https://www.youtube.com/watch?v=Be4NrE_mBvE", en: "https://www.youtube.com/watch?v=LO4nwzj2A4Y" },
+  trailerLabel: { fr: "Voir la démo en français", en: "Watch the English demo" },
   screenshotAspect: "portrait",
   accent: "coral",
   applicationCategory: "UtilitiesApplication",
@@ -22,8 +24,8 @@ export const boussoleApp = {
     en: "Read your magnetic heading and lock a direction to follow on Android.",
   },
   description: {
-    fr: ["Le cadran affiche le nord magnétique, le cap en degrés et une indication de fiabilité. Fixez le cap pour retrouver votre direction.", "La mesure fonctionne hors connexion, sans localisation, compte ni publicité. Un magnétomètre et un accéléromètre sont nécessaires."],
-    en: ["The dial displays magnetic north, your heading in degrees and an accuracy indicator. Lock your current heading to follow your direction.", "The compass works offline without location access, an account or ads. It requires a magnetometer and an accelerometer."],
+    fr: ["Le cadran affiche le nord magnétique, le cap en degrés et une indication de fiabilité. Fixez le cap pour retrouver votre direction.", "La mesure fonctionne hors connexion, sans localisation, compte ni publicité. Un magnétomètre et un accéléromètre sont nécessaires.", "Achat unique à 0,49 € TTC en France."],
+    en: ["The dial displays magnetic north, your heading in degrees and an accuracy indicator. Lock your current heading to follow your direction.", "The compass works offline without location access, an account or ads. It requires a magnetometer and an accelerometer.", "One-time purchase for €0.49 incl. VAT in France."],
   },
   features: {
     fr: ["Cap magnétique de 0 à 360°", "Verrouillage du cap", "Aide à la calibration"],
