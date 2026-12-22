@@ -4,7 +4,7 @@ export const gpsApp = {
   platform: "Android",
   platformKey: "android",
   status: "preparing",
-  statusLabel: { fr: "Publication en préparation", en: "Preparing for release" },
+  statusLabel: { fr: "Soumis à Google Play", en: "Submitted to Google Play" },
   storeUrl: "",
   storeLabel: { fr: "Google Play", en: "Google Play" },
   packageName: "com.studio501.compteurgpspro",
