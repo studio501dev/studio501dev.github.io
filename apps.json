@@ -23,9 +23,15 @@
     },
     "screenshots": {
       "fr": [
-        "/assets/apps/sonometre-pro/fr-night.png"
+        "/assets/apps/sonometre-pro/fr-signal.png",
+        "/assets/apps/sonometre-pro/fr-spl.png",
+        "/assets/apps/sonometre-pro/fr-history.png"
       ],
-      "en": []
+      "en": [
+        "/assets/apps/sonometre-pro/en-signal.png",
+        "/assets/apps/sonometre-pro/en-spl.png",
+        "/assets/apps/sonometre-pro/en-history.png"
+      ]
     },
     "storeUrl": "",
     "privacyUrl": "https://studio501.fr/privacy/sonometre-pro/"

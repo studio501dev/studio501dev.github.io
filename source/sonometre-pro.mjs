@@ -11,8 +11,8 @@ export const sonometreApp = {
   icon: "/assets/apps/sonometre-pro/icon.png",
   monogram: "Sp",
   screenshots: {
-    fr: ["/assets/apps/sonometre-pro/fr-night.png"],
-    en: [],
+    fr: ["/assets/apps/sonometre-pro/fr-signal.png", "/assets/apps/sonometre-pro/fr-spl.png", "/assets/apps/sonometre-pro/fr-history.png"],
+    en: ["/assets/apps/sonometre-pro/en-signal.png", "/assets/apps/sonometre-pro/en-spl.png", "/assets/apps/sonometre-pro/en-history.png"],
   },
   screenshotAspect: "portrait",
   accent: "violet",
