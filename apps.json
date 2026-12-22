@@ -3,7 +3,7 @@
     "slug": "luxmetre-pro",
     "name": "Luxmètre Pro",
     "platform": "Android",
-    "status": "preparing",
+    "status": "published",
     "icon": "/assets/apps/luxmetre-pro/icon.png",
     "summary": {
       "fr": "Mesurez l’éclairage ambiant en lux avec le capteur de votre téléphone Android.",
@@ -31,7 +31,7 @@
         "/assets/apps/luxmetre-pro/en-dark.png"
       ]
     },
-    "storeUrl": "",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.studio501.luxmetrepro",
     "privacyUrl": "https://studio501.fr/privacy/luxmetre-pro/"
   },
   {
