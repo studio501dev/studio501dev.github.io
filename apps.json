@@ -23,10 +23,12 @@
     },
     "screenshots": {
       "fr": [
-        "/assets/apps/luxmetre-pro/fr.png"
+        "/assets/apps/luxmetre-pro/fr.png",
+        "/assets/apps/luxmetre-pro/fr-dark.png"
       ],
       "en": [
-        "/assets/apps/luxmetre-pro/en.png"
+        "/assets/apps/luxmetre-pro/en.png",
+        "/assets/apps/luxmetre-pro/en-dark.png"
       ]
     },
     "storeUrl": "",
