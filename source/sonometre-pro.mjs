@@ -1,0 +1,86 @@
+export const sonometreApp = {
+  slug: "sonometre-pro",
+  name: "Sonomètre Pro",
+  platform: "Android",
+  platformKey: "android",
+  status: "preparing",
+  statusLabel: { fr: "Publication en préparation", en: "Preparing for release" },
+  storeUrl: "",
+  storeLabel: { fr: "Google Play", en: "Google Play" },
+  packageName: "com.studio501.sonometrepro",
+  icon: "/assets/apps/sonometre-pro/icon.png",
+  monogram: "Sp",
+  screenshots: {
+    fr: ["/assets/apps/sonometre-pro/fr-night.png"],
+    en: [],
+  },
+  screenshotAspect: "portrait",
+  accent: "violet",
+  applicationCategory: "UtilitiesApplication",
+  summary: {
+    fr: "Suivez le niveau du signal sonore en direct avec le microphone de votre téléphone Android.",
+    en: "Follow the sound signal level in real time using your Android phone’s microphone.",
+  },
+  description: {
+    fr: ["Affichez le signal en dBFS, consultez sa courbe et enregistrez les statistiques de vos sessions. L’étalonnage avec un sonomètre de référence permet une estimation en dB SPL.", "La mesure fonctionne hors connexion, sans compte ni publicité. Le microphone du téléphone limite la plage et la précision de la mesure."],
+    en: ["Read the signal in dBFS, view its history on a chart and save session statistics. Calibration against a reference sound level meter enables an estimate in dB SPL.", "Measurement works offline with no account or ads. The phone’s microphone limits the measurement range and accuracy."],
+  },
+  features: {
+    fr: ["Niveau du signal et courbe en direct", "Statistiques et historique local", "Étalonnage manuel avec référence"],
+    en: ["Live signal level and chart", "Statistics and local history", "Manual calibration against a reference"],
+  },
+  privacyLead: {
+    fr: "Les échantillons audio sont traités sur votre appareil uniquement pendant la mesure.",
+    en: "Audio samples are processed on your device only during measurement.",
+  },
+};
+
+export const sonometrePolicy = {
+  summary: sonometreApp.privacyLead,
+  "lastUpdated": {
+    "fr": "22 décembre 2026",
+    "en": "December 22, 2026"
+  },
+  "sections": {
+    "fr": [
+      {
+        "title": "Microphone et mesure",
+        "paragraphs": [
+          "L’application demande l’accès au microphone pour mesurer le signal sonore. Elle traite les échantillons audio dans la mémoire de l’appareil uniquement lorsqu’une mesure est active au premier plan. Studio 501 n’enregistre, ne reçoit et ne partage aucun audio. L’application fonctionne sans compte, sans publicité et sans service analytique."
+        ]
+      },
+      {
+        "title": "Statistiques et stockage",
+        "paragraphs": [
+          "Les statistiques de la session en cours restent en mémoire. Lorsque vous sauvegardez une session, seuls son horodatage, ses statistiques de niveau et son mode de mesure sont conservés dans le stockage privé de l’application. L’historique conserve les 30 sessions sauvegardées les plus récentes. La référence d’étalonnage est aussi enregistrée sur l’appareil. Les données de l’application sont exclues de la sauvegarde Android. Supprimez les sessions dans le menu Historique, revenez au mode dBFS pour retirer l’étalonnage, ou effacez toutes les données depuis les paramètres Android. La désinstallation efface les données locales de l’application."
+        ]
+      },
+      {
+        "title": "Google Play",
+        "paragraphs": [
+          "La mesure fonctionne hors connexion. Si vous avez installé l’application par Google Play, Google Play peut vérifier et livrer les mises à jour et traiter les informations de distribution selon sa propre politique. La page de confidentialité peut s’ouvrir dans le navigateur. Aucun résultat de mesure n’est transmis à ces services."
+        ]
+      }
+    ],
+    "en": [
+      {
+        "title": "Microphone and measurement",
+        "paragraphs": [
+          "The app requests microphone access to measure the sound signal. It processes audio samples in device memory only during active foreground measurement. Studio 501 does not record, receive, or share audio. The app has no user account, advertising, or analytics service."
+        ]
+      },
+      {
+        "title": "Statistics and storage",
+        "paragraphs": [
+          "Current session statistics remain in memory. When you save a session, only its timestamp, level statistics, and measurement mode are retained in the app’s private device storage. History keeps the 30 most recent saved sessions. The calibration reference is also kept on the device. App data is excluded from Android backup. Delete saved sessions from History, return to dBFS mode to remove calibration, or clear all app data in Android settings. Uninstalling the app removes its local data."
+        ]
+      },
+      {
+        "title": "Google Play",
+        "paragraphs": [
+          "Measurement works offline. If you installed the app through Google Play, Google Play can check for and deliver updates and process distribution information under its own policy. The privacy policy page may open in your browser. The app sends no measurement results to these services."
+        ]
+      }
+    ]
+  }
+};

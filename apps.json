@@ -1,5 +1,36 @@
 [
   {
+    "slug": "sonometre-pro",
+    "name": "Sonomètre Pro",
+    "platform": "Android",
+    "status": "preparing",
+    "icon": "/assets/apps/sonometre-pro/icon.png",
+    "summary": {
+      "fr": "Suivez le niveau du signal sonore en direct avec le microphone de votre téléphone Android.",
+      "en": "Follow the sound signal level in real time using your Android phone’s microphone."
+    },
+    "features": {
+      "fr": [
+        "Niveau du signal et courbe en direct",
+        "Statistiques et historique local",
+        "Étalonnage manuel avec référence"
+      ],
+      "en": [
+        "Live signal level and chart",
+        "Statistics and local history",
+        "Manual calibration against a reference"
+      ]
+    },
+    "screenshots": {
+      "fr": [
+        "/assets/apps/sonometre-pro/fr-night.png"
+      ],
+      "en": []
+    },
+    "storeUrl": "",
+    "privacyUrl": "https://studio501.fr/privacy/sonometre-pro/"
+  },
+  {
     "slug": "boussole-pro",
     "name": "Boussole Pro",
     "platform": "Android",

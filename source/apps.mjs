@@ -1,3 +1,4 @@
+import { sonometreApp } from "./sonometre-pro.mjs";
 import { boussoleApp } from "./boussole-pro.mjs";
 import { luxmetreApp } from "./luxmetre-pro.mjs";
 import { niveauApp } from "./niveau.mjs";
@@ -42,6 +43,7 @@ export const site = {
 };
 
 export const apps = [
+  sonometreApp,
   boussoleApp,
   luxmetreApp,
   niveauApp,
