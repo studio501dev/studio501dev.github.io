@@ -14,6 +14,8 @@ export const sonometreApp = {
     fr: ["/assets/apps/sonometre-pro/fr-signal.png", "/assets/apps/sonometre-pro/fr-spl.png", "/assets/apps/sonometre-pro/fr-history.png"],
     en: ["/assets/apps/sonometre-pro/en-signal.png", "/assets/apps/sonometre-pro/en-spl.png", "/assets/apps/sonometre-pro/en-history.png"],
   },
+  trailerUrl: { fr: "https://www.youtube.com/watch?v=klGWexUtROg", en: "https://www.youtube.com/watch?v=j_gmPVXCbq0" },
+  trailerLabel: { fr: "Voir la démo", en: "Watch the demo" },
   screenshotAspect: "portrait",
   accent: "violet",
   applicationCategory: "UtilitiesApplication",
@@ -22,8 +24,8 @@ export const sonometreApp = {
     en: "Follow the sound signal level in real time using your Android phone’s microphone.",
   },
   description: {
-    fr: ["Affichez le signal en dBFS, consultez sa courbe et enregistrez les statistiques de vos sessions. L’étalonnage avec un sonomètre de référence permet une estimation en dB SPL.", "La mesure fonctionne hors connexion, sans compte ni publicité. Le microphone du téléphone limite la plage et la précision de la mesure."],
-    en: ["Read the signal in dBFS, view its history on a chart and save session statistics. Calibration against a reference sound level meter enables an estimate in dB SPL.", "Measurement works offline with no account or ads. The phone’s microphone limits the measurement range and accuracy."],
+    fr: ["Affichez le signal en dBFS, consultez sa courbe et enregistrez les statistiques de vos sessions. L’étalonnage avec un sonomètre de référence permet une estimation en dB SPL.", "La mesure fonctionne hors connexion, sans compte ni publicité. Le microphone du téléphone limite la plage et la précision de la mesure.", "Achat unique à 0,49 € TTC en France."],
+    en: ["Read the signal in dBFS, view its history on a chart and save session statistics. Calibration against a reference sound level meter enables an estimate in dB SPL.", "Measurement works offline with no account or ads. The phone’s microphone limits the measurement range and accuracy.", "One-time purchase. €0.49 including VAT in France."],
   },
   features: {
     fr: ["Niveau du signal et courbe en direct", "Statistiques et historique local", "Étalonnage manuel avec référence"],
