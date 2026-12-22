@@ -11,9 +11,11 @@ export const gpsApp = {
   icon: "/assets/apps/compteur-gps-pro/icon.png",
   monogram: "GPS",
   screenshots: {
-    fr: ["/assets/apps/compteur-gps-pro/fr-day.png", "/assets/apps/compteur-gps-pro/fr-night.png"],
-    en: [],
+    fr: ["/assets/apps/compteur-gps-pro/fr-01-cadran.png", "/assets/apps/compteur-gps-pro/fr-02-numerique.png", "/assets/apps/compteur-gps-pro/fr-03-historique.png"],
+    en: ["/assets/apps/compteur-gps-pro/en-01-cadran.png", "/assets/apps/compteur-gps-pro/en-02-numerique.png", "/assets/apps/compteur-gps-pro/en-03-historique.png"],
   },
+  trailerUrl: { fr: "https://www.youtube.com/watch?v=jiR7o1yi230", en: "https://www.youtube.com/watch?v=_GdNMhHLcXQ" },
+  trailerLabel: { fr: "Voir la démo", en: "Watch the demo" },
   screenshotAspect: "portrait",
   accent: "coral",
   applicationCategory: "UtilitiesApplication",
@@ -22,8 +24,8 @@ export const gpsApp = {
     en: "See your GPS speed, distance and trip statistics on Android.",
   },
   description: {
-    fr: ["Affichez votre vitesse en km/h ou mph sur un cadran ou en grands chiffres. Consultez la distance, la durée GPS, la moyenne et le maximum. Les captures montrent un trajet simulé.", "La mesure fonctionne hors connexion, sans compte ni publicité. La réception satellite et le matériel influencent la qualité des mesures."],
-    en: ["See your speed in km/h or mph on a dial or a large numeric display. Check distance, GPS duration, average and maximum speed. Screenshots show a simulated trip.", "Measurement works offline with no account or ads. Satellite reception and your device affect measurement quality."],
+    fr: ["Affichez votre vitesse en km/h ou mph sur un cadran ou en grands chiffres. Consultez la distance, la durée GPS, la moyenne et le maximum. Les captures montrent un trajet simulé.", "La mesure fonctionne hors connexion, sans compte ni publicité. La réception satellite et le matériel influencent la qualité des mesures.", "Achat unique à 0,49 € TTC en France."],
+    en: ["See your speed in km/h or mph on a dial or a large numeric display. Check distance, GPS duration, average and maximum speed. Screenshots show a simulated trip.", "Measurement works offline with no account or ads. Satellite reception and your device affect measurement quality.", "One-time purchase. €0.49 including VAT in France."],
   },
   features: {
     fr: ["Cadran ou grands chiffres", "Signal GPS et statistiques du trajet", "Historique local sans coordonnées"],

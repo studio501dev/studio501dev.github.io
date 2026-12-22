@@ -23,10 +23,15 @@
     },
     "screenshots": {
       "fr": [
-        "/assets/apps/compteur-gps-pro/fr-day.png",
-        "/assets/apps/compteur-gps-pro/fr-night.png"
+        "/assets/apps/compteur-gps-pro/fr-01-cadran.png",
+        "/assets/apps/compteur-gps-pro/fr-02-numerique.png",
+        "/assets/apps/compteur-gps-pro/fr-03-historique.png"
       ],
-      "en": []
+      "en": [
+        "/assets/apps/compteur-gps-pro/en-01-cadran.png",
+        "/assets/apps/compteur-gps-pro/en-02-numerique.png",
+        "/assets/apps/compteur-gps-pro/en-03-historique.png"
+      ]
     },
     "storeUrl": "",
     "privacyUrl": "https://studio501.fr/privacy/compteur-gps-pro/"
