@@ -1,5 +1,40 @@
 [
   {
+    "slug": "boussole-pro",
+    "name": "Boussole Pro",
+    "platform": "Android",
+    "status": "preparing",
+    "icon": "/assets/apps/boussole-pro/icon.png",
+    "summary": {
+      "fr": "Lisez votre cap magnétique et fixez une direction à suivre sur Android.",
+      "en": "Read your magnetic heading and lock a direction to follow on Android."
+    },
+    "features": {
+      "fr": [
+        "Cap magnétique de 0 à 360°",
+        "Verrouillage du cap",
+        "Aide à la calibration"
+      ],
+      "en": [
+        "Magnetic heading from 0 to 360°",
+        "Heading lock",
+        "Calibration guidance"
+      ]
+    },
+    "screenshots": {
+      "fr": [
+        "/assets/apps/boussole-pro/fr-day.png",
+        "/assets/apps/boussole-pro/fr-night.png"
+      ],
+      "en": [
+        "/assets/apps/boussole-pro/en-day.png",
+        "/assets/apps/boussole-pro/en-night.png"
+      ]
+    },
+    "storeUrl": "",
+    "privacyUrl": "https://studio501.fr/privacy/boussole-pro/"
+  },
+  {
     "slug": "luxmetre-pro",
     "name": "Luxmètre Pro",
     "platform": "Android",

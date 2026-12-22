@@ -1,3 +1,4 @@
+import { boussolePolicy } from "./boussole-pro.mjs";
 import { luxmetrePolicy } from "./luxmetre-pro.mjs";
 import { niveauPolicy } from "./niveau.mjs";
 import { filoraPolicy } from "./filora.mjs";
@@ -10,6 +11,7 @@ import { escalePolicies } from "./escale.mjs";
 import { aureliaPolicy } from "./aurelia.mjs";
 
 export const policies = {
+  "boussole-pro": boussolePolicy,
   "luxmetre-pro": luxmetrePolicy,
   niveau: niveauPolicy,
   aurelia: aureliaPolicy,

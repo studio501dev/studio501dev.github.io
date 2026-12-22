@@ -1,3 +1,4 @@
+import { boussoleApp } from "./boussole-pro.mjs";
 import { luxmetreApp } from "./luxmetre-pro.mjs";
 import { niveauApp } from "./niveau.mjs";
 import { filoraApp } from "./filora.mjs";
@@ -41,6 +42,7 @@ export const site = {
 };
 
 export const apps = [
+  boussoleApp,
   luxmetreApp,
   niveauApp,
   nualumiApp,
