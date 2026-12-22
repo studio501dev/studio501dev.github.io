@@ -17,19 +17,20 @@ export const sonometreApp = {
   trailerUrl: { fr: "https://www.youtube.com/watch?v=klGWexUtROg", en: "https://www.youtube.com/watch?v=j_gmPVXCbq0" },
   trailerLabel: { fr: "Voir la démo", en: "Watch the demo" },
   screenshotAspect: "portrait",
+  screenshotNote: { fr: "Ces captures et la vidéo montrent la version précédente, avec un signal simulé.", en: "These screenshots and the video show the previous version with a simulated signal." },
   accent: "violet",
   applicationCategory: "UtilitiesApplication",
   summary: {
-    fr: "Suivez le niveau du signal sonore en direct avec le microphone de votre téléphone Android.",
-    en: "Follow the sound signal level in real time using your Android phone’s microphone.",
+    fr: "Suivez le niveau sonore sur Android avec une estimation en dB(A) après étalonnage et un mode dBFS.",
+    en: "Track sound on Android with an estimated dB(A) reading after calibration and a dBFS mode.",
   },
   description: {
-    fr: ["Affichez le signal en dBFS, consultez sa courbe et enregistrez les statistiques de vos sessions. L’étalonnage avec un sonomètre de référence permet une estimation en dB SPL.", "La mesure fonctionne hors connexion, sans compte ni publicité. Le microphone du téléphone limite la plage et la précision de la mesure.", "Achat unique à 0,49 € TTC en France."],
-    en: ["Read the signal in dBFS, view its history on a chart and save session statistics. Calibration against a reference sound level meter enables an estimate in dB SPL.", "Measurement works offline with no account or ads. The phone’s microphone limits the measurement range and accuracy.", "One-time purchase. €0.49 including VAT in France."],
+    fr: ["À partir de la version 1.1.0, le mode par défaut affiche une estimation du niveau sonore pondéré A en dB(A) après étalonnage avec un sonomètre de référence. Le mode dBFS est disponible dans les options pour consulter le niveau du signal numérique du microphone. Suivez la courbe en direct et enregistrez les statistiques de vos sessions.", "La mesure fonctionne hors connexion, sans compte ni publicité. Le microphone du téléphone limite la plage et la précision de la mesure.", "Achat unique à 0,49 € TTC en France."],
+    en: ["Starting with version 1.1.0, the default mode displays an estimated A-weighted sound level in dB(A) after calibration against a reference sound level meter. Choose dBFS in Options to view the microphone’s digital signal level. Follow the live chart and save session statistics.", "Measurement works offline with no account or ads. The phone’s microphone limits the measurement range and accuracy.", "One-time purchase. €0.49 including VAT in France."],
   },
   features: {
-    fr: ["Niveau du signal et courbe en direct", "Statistiques et historique local", "Étalonnage manuel avec référence"],
-    en: ["Live signal level and chart", "Statistics and local history", "Manual calibration against a reference"],
+    fr: ["Estimation en dB(A) après étalonnage, mode dBFS en option", "Statistiques et historique local", "Étalonnage manuel avec référence"],
+    en: ["Estimated dB(A) after calibration, optional dBFS mode", "Statistics and local history", "Manual calibration against a reference"],
   },
   privacyLead: {
     fr: "Les échantillons audio sont traités sur votre appareil uniquement pendant la mesure.",
@@ -54,7 +55,7 @@ export const sonometrePolicy = {
       {
         "title": "Statistiques et stockage",
         "paragraphs": [
-          "Les statistiques de la session en cours restent en mémoire. Lorsque vous sauvegardez une session, seuls son horodatage, ses statistiques de niveau et son mode de mesure sont conservés dans le stockage privé de l’application. L’historique conserve les 30 sessions sauvegardées les plus récentes. La référence d’étalonnage est aussi enregistrée sur l’appareil. Les données de l’application sont exclues de la sauvegarde Android. Supprimez les sessions dans le menu Historique, revenez au mode dBFS pour retirer l’étalonnage, ou effacez toutes les données depuis les paramètres Android. La désinstallation efface les données locales de l’application."
+          "Les statistiques de la session en cours restent en mémoire. Lorsque vous sauvegardez une session, seuls son horodatage, ses statistiques de niveau et son mode de mesure sont conservés dans le stockage privé de l’application. L’historique conserve les 30 sessions sauvegardées les plus récentes. La référence d’étalonnage est aussi enregistrée sur l’appareil. Les données de l’application sont exclues de la sauvegarde Android. Supprimez les sessions dans le menu Historique, retirez l’étalonnage dans le menu Étalonnage, ou effacez toutes les données depuis les paramètres Android. La désinstallation efface les données locales de l’application."
         ]
       },
       {
@@ -74,7 +75,7 @@ export const sonometrePolicy = {
       {
         "title": "Statistics and storage",
         "paragraphs": [
-          "Current session statistics remain in memory. When you save a session, only its timestamp, level statistics, and measurement mode are retained in the app’s private device storage. History keeps the 30 most recent saved sessions. The calibration reference is also kept on the device. App data is excluded from Android backup. Delete saved sessions from History, return to dBFS mode to remove calibration, or clear all app data in Android settings. Uninstalling the app removes its local data."
+          "Current session statistics remain in memory. When you save a session, only its timestamp, level statistics, and measurement mode are retained in the app’s private device storage. History keeps the 30 most recent saved sessions. The calibration reference is also kept on the device. App data is excluded from Android backup. Delete saved sessions from History, remove calibration from the Calibration menu, or clear all app data in Android settings. Uninstalling the app removes its local data."
         ]
       },
       {
