@@ -25,12 +25,12 @@ export const sonometreApp = {
     en: "Track sound on Android with an estimated dB(A) reading after calibration and a dBFS mode.",
   },
   description: {
-    fr: ["À partir de la version 1.1.0, le mode par défaut affiche une estimation du niveau sonore pondéré A en dB(A) après étalonnage avec un sonomètre de référence. Le mode dBFS est disponible dans les options pour consulter le niveau du signal numérique du microphone. Suivez la courbe en direct et enregistrez les statistiques de vos sessions.", "La mesure fonctionne hors connexion, sans compte ni publicité. Le microphone du téléphone limite la plage et la précision de la mesure.", "Achat unique à 0,49 € TTC en France."],
-    en: ["Starting with version 1.1.0, the default mode displays an estimated A-weighted sound level in dB(A) after calibration against a reference sound level meter. Choose dBFS in Options to view the microphone’s digital signal level. Follow the live chart and save session statistics.", "Measurement works offline with no account or ads. The phone’s microphone limits the measurement range and accuracy.", "One-time purchase. €0.49 including VAT in France."],
+    fr: ["À partir de la version 1.1.1, le signal du microphone s’affiche immédiatement en dBFS, sans étalonnage. Pour estimer le niveau sonore pondéré A en dB(A), configurez l’application avec un sonomètre de référence. Suivez la courbe en direct et enregistrez les statistiques de vos sessions.", "La mesure fonctionne hors connexion, sans compte ni publicité. Le microphone du téléphone limite la plage et la précision de la mesure.", "Achat unique à 0,49 € TTC en France."],
+    en: ["Starting with version 1.1.1, the microphone signal appears immediately in dBFS without calibration. Set up the app against a reference sound level meter to get estimated A-weighted readings in dB(A). Follow the live chart and save session statistics.", "Measurement works offline with no account or ads. The phone’s microphone limits the measurement range and accuracy.", "One-time purchase. €0.49 including VAT in France."],
   },
   features: {
-    fr: ["Estimation en dB(A) après étalonnage, mode dBFS en option", "Statistiques et historique local", "Étalonnage manuel avec référence"],
-    en: ["Estimated dB(A) after calibration, optional dBFS mode", "Statistics and local history", "Manual calibration against a reference"],
+    fr: ["Signal dBFS immédiat, estimation en dB(A) après étalonnage", "Statistiques et historique local", "Étalonnage manuel avec référence"],
+    en: ["Instant dBFS readings, estimated dB(A) after calibration", "Statistics and local history", "Manual calibration against a reference"],
   },
   privacyLead: {
     fr: "Les échantillons audio sont traités sur votre appareil uniquement pendant la mesure.",

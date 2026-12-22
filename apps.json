@@ -48,12 +48,12 @@
     },
     "features": {
       "fr": [
-        "Estimation en dB(A) après étalonnage, mode dBFS en option",
+        "Signal dBFS immédiat, estimation en dB(A) après étalonnage",
         "Statistiques et historique local",
         "Étalonnage manuel avec référence"
       ],
       "en": [
-        "Estimated dB(A) after calibration, optional dBFS mode",
+        "Instant dBFS readings, estimated dB(A) after calibration",
         "Statistics and local history",
         "Manual calibration against a reference"
       ]
