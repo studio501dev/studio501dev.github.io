@@ -1,9 +1,41 @@
 [
   {
+    "slug": "compteur-gps-pro",
+    "name": "Compteur GPS Pro",
+    "platform": "Android",
+    "status": "preparing",
+    "icon": "/assets/apps/compteur-gps-pro/icon.png",
+    "summary": {
+      "fr": "Affichez votre vitesse GPS, la distance et les statistiques de votre trajet sur Android.",
+      "en": "See your GPS speed, distance and trip statistics on Android."
+    },
+    "features": {
+      "fr": [
+        "Cadran ou grands chiffres",
+        "Signal GPS et statistiques du trajet",
+        "Historique local sans coordonnées"
+      ],
+      "en": [
+        "Dial or large numeric display",
+        "GPS signal and trip statistics",
+        "Local history without coordinates"
+      ]
+    },
+    "screenshots": {
+      "fr": [
+        "/assets/apps/compteur-gps-pro/fr-day.png",
+        "/assets/apps/compteur-gps-pro/fr-night.png"
+      ],
+      "en": []
+    },
+    "storeUrl": "",
+    "privacyUrl": "https://studio501.fr/privacy/compteur-gps-pro/"
+  },
+  {
     "slug": "sonometre-pro",
     "name": "Sonomètre Pro",
     "platform": "Android",
-    "status": "preparing",
+    "status": "published",
     "icon": "/assets/apps/sonometre-pro/icon.png",
     "summary": {
       "fr": "Suivez le niveau du signal sonore en direct avec le microphone de votre téléphone Android.",
@@ -33,7 +65,7 @@
         "/assets/apps/sonometre-pro/en-history.png"
       ]
     },
-    "storeUrl": "",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.studio501.sonometrepro",
     "privacyUrl": "https://studio501.fr/privacy/sonometre-pro/"
   },
   {

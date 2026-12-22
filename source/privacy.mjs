@@ -1,3 +1,4 @@
+import { gpsPolicy } from "./compteur-gps-pro.mjs";
 import { sonometrePolicy } from "./sonometre-pro.mjs";
 import { boussolePolicy } from "./boussole-pro.mjs";
 import { luxmetrePolicy } from "./luxmetre-pro.mjs";
@@ -12,6 +13,7 @@ import { escalePolicies } from "./escale.mjs";
 import { aureliaPolicy } from "./aurelia.mjs";
 
 export const policies = {
+  "compteur-gps-pro": gpsPolicy,
   "sonometre-pro": sonometrePolicy,
   "boussole-pro": boussolePolicy,
   "luxmetre-pro": luxmetrePolicy,

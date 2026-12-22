@@ -1,3 +1,4 @@
+import { gpsApp } from "./compteur-gps-pro.mjs";
 import { sonometreApp } from "./sonometre-pro.mjs";
 import { boussoleApp } from "./boussole-pro.mjs";
 import { luxmetreApp } from "./luxmetre-pro.mjs";
@@ -43,6 +44,7 @@ export const site = {
 };
 
 export const apps = [
+  gpsApp,
   sonometreApp,
   boussoleApp,
   luxmetreApp,
